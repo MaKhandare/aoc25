@@ -3,11 +3,24 @@
 My solutions to Advent of Code 2025, written in **hanmat**, a programming
 language I built myself.
 
-hanmat is heavily inspired by [Uiua](https://www.uiua.org), an array-oriented,
-stack-based programming language, and uses Chinese characters as its glyphs.
+From the hanmat README:
 
-It grows with the puzzles: whenever a solution needs a glyph the language
-doesn't have yet, or when one would just be nice to have, I try to add it.
+> hanmat is a small **array-oriented, stack-based** programming language
+> written in OCaml. Its functions are hanzi (Chinese characters), and its
+> design is heavily inspired by [Uiua](https://www.uiua.org). I built it as my
+> final project for a lecture on domain-specific languages at Salzburg
+> University of Applied Sciences, to put tokenizing, lexing, parsing and
+> interpreting into practice on a language of my own. Along the way it became
+> good enough to solve easy Advent of Code puzzles.
+>
+> This is not a serious language. It's a fun project and will never be used for
+> anything except my attempts to absolutely fail in Advent of Code.
+>
+> I am not a native Chinese speaker, but I am actively studying it. So some
+> characters might seem odd to a native speaker.
+
+Whenever a solution needs a character the language doesn't have yet, or when
+one would just be nice to have, I try to add it.
 
 hanmat is not public, because it looks disgusting right now. If I have time to
 clean it up, I will make it public.
@@ -16,8 +29,5 @@ clean it up, I will make it public.
 
 Fun.
 
-Also, during a lecture on domain-specific languages at Salzburg University of
-Applied Sciences, we learned about lexing, parsing and interpreting programming
-languages. We used Java and ANTLR 4 for that, but I wanted to understand what
-goes on behind the scenes, so I tried writing my own language from scratch in
-OCaml.
+Also, in that lecture we used Java and ANTLR 4, but I wanted to understand what
+goes on behind the scenes, so I wrote my own language from scratch in OCaml.
